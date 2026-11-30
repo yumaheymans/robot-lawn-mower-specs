@@ -97,6 +97,9 @@
     <li><a href="https://bestrobotmower.co/mowers/lymow-one-plus?utm_source=github&utm_medium=pages&utm_campaign=black-friday" rel="noopener">Lymow One Plus</a>: $2,499 at Lymow Store, was $2,599</li>
   </ul>
 </div>
+  <div class="event" id="gift-note" data-until="2026-12-25T23:59:59Z">
+  <p style="margin:0"><b>Giving one for Christmas?</b> <a href="https://bestrobotmower.co/gifts?utm_source=github&utm_medium=pages&utm_campaign=holiday-gifts" rel="noopener">The robot mower gift guide</a> picks the best mowers to give in four budgets from today's store prices, with the real price drops among them, each store's delivery and return terms, and its Christmas order-by date where it has published one.</p>
+</div>
   <div class="event" id="spring-note" data-until="2027-06-30T23:59:59Z">
   <p style="margin:0"><b>Buying in spring?</b> Most robot mowers are bought from March. BestRobotMower.co reads every brand store's price and stock each morning: <a href="https://bestrobotmower.co/price-alerts?utm_source=github&utm_medium=pages&utm_campaign=spring-alert" rel="noopener">leave your email for its price alerts</a> and it sends one round-up on March 1, 2027 with every store price and stock state for the mowers you follow (or its pick for each kind of lawn), plus each real price drop before then.</p>
 </div>
@@ -1687,7 +1690,7 @@
   }).catch(function(){});
 })();
 </script>
-<script>(function(){var n=document.getElementById("event-note");if(n&&Date.now()>Date.parse(n.dataset.until))n.remove();})();</script>
+<script>(function(){document.querySelectorAll("[data-until]").forEach(function(n){if(Date.now()>Date.parse(n.dataset.until))n.remove();});})();</script>
 <script>(function(){var n=document.getElementById("spring-note");if(n&&Date.now()>Date.parse(n.dataset.until))n.remove();})();</script>
 </body>
 </html>
