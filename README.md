@@ -118,6 +118,7 @@ Analyses of this record on the site:
 
 - [Black Friday 2026 robot mower deals: which are real](https://bestrobotmower.co/deals/black-friday?utm_source=github&utm_medium=readme&utm_campaign=black-friday), measured every morning from Nov 1 against each store's own prices (live through Dec 3)
 - [Prime Big Deal Days 2026: What Robot Mower Prices Really Did](https://bestrobotmower.co/blog/prime-big-deal-days-2026-robot-mower-prices?utm_source=github&utm_medium=readme&utm_campaign=mower-dataset)
+- [When to Buy a Robot Mower: What 2026 Prices Show](https://bestrobotmower.co/blog/when-to-buy-a-robot-mower?utm_source=github&utm_medium=readme&utm_campaign=mower-dataset)
 
 | Column | Description |
 |---|---|
