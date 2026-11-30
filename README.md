@@ -49,7 +49,7 @@ Amazon listings state their own prices, so none is counted here. Today's list: [
 <!-- bf-drops:end -->
 
 <!-- spring-alert:start -->
-**Buying in spring 2027?** Most robot mowers are bought from March. Leave your email on [any comparison](https://bestrobotmower.co/compare?utm_source=github&utm_medium=readme&utm_campaign=spring-alert#spring-alert) or [the ranked table](https://bestrobotmower.co/?utm_source=github&utm_medium=readme&utm_campaign=spring-alert#spring-alert) and BestRobotMower.co sends one round-up on March 1 with every store price and stock state it reads for those mowers, plus each real price drop before then.
+**Buying in spring 2027?** Most robot mowers are bought from March. [Leave your email for BestRobotMower.co's price alerts](https://bestrobotmower.co/price-alerts?utm_source=github&utm_medium=readme&utm_campaign=spring-alert) and it sends one round-up on March 1 with every store price and stock state it reads for the mowers you follow (or its pick for each kind of lawn), plus each real price drop before then.
 <!-- spring-alert:end -->
 
 
