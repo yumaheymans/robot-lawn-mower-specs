@@ -15,7 +15,7 @@ with attribution.
 
 <!-- bf-drops:start -->
 <details>
-<summary><b>25 real Black Friday price drops as of Nov 27 (UTC)</b>: store prices below every price the same store charged in the 30 days before</summary>
+<summary><b>24 real Black Friday price drops as of Nov 30 (UTC)</b>: store prices below every price the same store charged in the 30 days before</summary>
 
 | Model | Store | Now | Was |
 |---|---|---|---|
@@ -24,7 +24,6 @@ with attribution.
 | [Ecovacs Goat A2000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-a2000-lidar-pro?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Ecovacs Store | $1,329 | $1,999.99 |
 | [Ecovacs Goat A3000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-a3000-lidar-pro?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Ecovacs Store | $1,799 | $2,499.99 |
 | [Dreame Roboticmower A3 AWD Pro 3500](https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-3500?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Dreame Yard Care Store | $1,889.99 | $2,599.99 |
-| [Husqvarna Automower 410 iQ](https://bestrobotmower.co/mowers/husqvarna-automower-410-iq?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Husqvarna Store | $1,999.99 | $2,599.99 |
 | [Dreame A3 AWD](https://bestrobotmower.co/mowers/dreame-a3-awd?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Dreame Yard Care Store | $1,099.99 | $1,399.99 |
 | [Anthbot N8](https://bestrobotmower.co/mowers/anthbot-n8?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Anthbot Store | $1,359 | $1,699 |
 | [Anthbot M5](https://bestrobotmower.co/mowers/anthbot-m5?utm_source=github&utm_medium=readme&utm_campaign=black-friday) | Anthbot Store | $549 | $679 |
