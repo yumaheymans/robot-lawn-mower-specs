@@ -57,6 +57,11 @@ Amazon listings state their own prices, so none is counted here. Today's list: [
 
 **By budget, with today's store prices:** [best robot mower under $1,000](https://bestrobotmower.co/best-for/under-1000?utm_source=github&utm_medium=readme&utm_campaign=mower-dataset), [under $1,500](https://bestrobotmower.co/best-for/under-1500?utm_source=github&utm_medium=readme&utm_campaign=mower-dataset) and [under $2,000](https://bestrobotmower.co/best-for/under-2000?utm_source=github&utm_medium=readme&utm_campaign=mower-dataset), each ranked by the 0-5 score.
 
+<!-- buyer-questions:start -->
+**Questions buyers ask, answered for every model in this dataset:** [safe for pets and kids?](https://bestrobotmower.co/questions/are-robot-mowers-safe-for-pets?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), [work in the rain?](https://bestrobotmower.co/questions/do-robot-mowers-work-in-the-rain?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), [get stolen?](https://bestrobotmower.co/questions/do-robot-mowers-get-stolen?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), [need Wi-Fi?](https://bestrobotmower.co/questions/do-robot-mowers-need-wifi?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), [how high can they cut?](https://bestrobotmower.co/questions/robot-mower-cutting-height?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), [how loud?](https://bestrobotmower.co/questions/how-loud-is-a-robot-mower?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), [battery life per charge?](https://bestrobotmower.co/questions/robot-mower-battery-life?utm_source=github&utm_medium=readme&utm_campaign=buyer-questions), each from the makers' own specs with today's store prices.
+<!-- buyer-questions:end -->
+
+
 ## 🔎 Explore it in your browser
 
 **[Interactive spec explorer → yumaheymans.github.io/robot-lawn-mower-specs](https://yumaheymans.github.io/robot-lawn-mower-specs/)**
