@@ -11,6 +11,8 @@ Every spec links back to the manufacturer source that proves it, and every score
 those specs (no user polls, no opinion). Released under **[CC BY 4.0](LICENSE)** so you can use it freely
 with attribution.
 
+**Buying for a steep lawn?** The [US steep-lawn buying shortlist](https://bestrobotmower.co/best-for/steep-terraced?utm_source=github&utm_medium=readme&utm_campaign=steep-lawn#shop-by-slope) uses these specs to filter by measured working grade and lawn size, then shows dated seller prices and availability. It also offers a one-time email when a model becomes available. BestRobotMower.co may earn commissions from purchases through its seller links.
+
 **Black Friday 2026:** [which robot mower store prices are real drops](https://bestrobotmower.co/deals/black-friday?utm_source=github&utm_medium=readme&utm_campaign=black-friday), read every morning since Nov 1 against each store's own prices.
 
 <!-- bf-drops:start -->
