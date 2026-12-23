@@ -2,6 +2,12 @@
 
 Each release is a dated, citable snapshot. Robot-mower prices move often; the live, always-current version is at [bestrobotmower.co/dataset](https://bestrobotmower.co/dataset?utm_source=github&utm_medium=readme&utm_campaign=mower-dataset).
 
+## Unreleased (2026-12-23)
+
+### Added
+
+- **`data/business-warranty.csv`**: whether each maker's warranty still holds when a business uses the mower, 38 rows (16 makers in the US, 11 in the UK, 11 in Australia), each with the sentence from the maker's own terms and the day it was read. On the site: [robot mower warranties for business use](https://bestrobotmower.co/commercial/robot-mower-warranty?utm_source=github&utm_medium=changelog&utm_campaign=business-warranty).
+
 ## v2026.11.08 (2026-11-08)
 
 **The record through Nov 8, with the first week of the Black Friday sales, and an explorer that shows live prices.** Prices as of 2026-11-08; 56 of the 76 headline prices are the seller's live price read from its own product data.

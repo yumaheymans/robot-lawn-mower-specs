@@ -93,12 +93,24 @@ influenced by affiliate relationships.
 | [`data/mowers.json`](data/mowers.json) | JSON (with dataset metadata) | 76 |
 | [`data/price-history.csv`](data/price-history.csv) | CSV: every store price read, daily | 2637 |
 | [`data/price-history.json`](data/price-history.json) | JSON (with record metadata) | 2637 |
+| [`data/business-warranty.csv`](data/business-warranty.csv) | CSV: whether each maker's warranty covers a business | 38 |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in each release | n/a |
 | [`methodology.md`](methodology.md) | The full 0-5 scoring rubric | n/a |
 
 - **76 shipping** models (on sale now, scored)
 - Prices as of **2026-11-08**: 56 of the 76 headline prices are the brand store's live price read from its own
   product feed; the rest were checked by hand on the date in `price_as_of`.
+
+## Warranty when a business uses the mower
+
+Most robot mowers are sold for use at home, and many makers' warranties end when a business uses one: a lawn care firm at its clients' lawns, a rental, a holiday let. [`data/business-warranty.csv`](data/business-warranty.csv) holds what each maker's own terms say, for 16 makers in the US, 11 in the UK and 11 in Australia, with the sentence it rests on and the day it was read (2026-12-23).
+
+- Cover a business in the US: Kress, ECHO. In part: Husqvarna. For about three months: Dreame, Greenworks.
+- Exclude it in the US: Segway Navimow, MOVA, Roborock, Worx, Yarbo, Lymow, Mammotion.
+- Cover a business in the UK: Kress, Husqvarna.
+- Cover a business in Australia: Kress. There a business also has consumer rights against the shop on what it buys under $100,000 to help run itself (business.gov.au).
+
+The same list with what counts as business use and what to ask a maker: [robot mower warranties for business use](https://bestrobotmower.co/commercial/robot-mower-warranty?utm_source=github&utm_medium=readme&utm_campaign=business-warranty). For a firm that mows for clients, the site works out from its own client list which lawns suit a robot, what to charge and what the freed hours are worth: [US planner](https://bestrobotmower.co/commercial/landscapers?utm_source=github&utm_medium=readme&utm_campaign=business-warranty), [UK planner](https://bestrobotmower.co/uk/robot-mowers-for-gardeners?utm_source=github&utm_medium=readme&utm_campaign=business-warranty), [Australian planner](https://bestrobotmower.co/au/robot-mowers-for-lawn-mowing-businesses?utm_source=github&utm_medium=readme&utm_campaign=business-warranty).
 
 ## Daily price record
 
