@@ -11,6 +11,10 @@ Every spec links back to the manufacturer source that proves it, and every score
 those specs (no user polls, no opinion). Released under **[CC BY 4.0](LICENSE)** so you can use it freely
 with attribution.
 
+<!-- lawn:start -->
+**Which of these can handle your lawn?** [Measure it by address](https://bestrobotmower.co/measure-my-lawn?utm_source=github&utm_medium=readme&utm_campaign=measure-my-lawn): size from the aerial photo, slope from USGS 1 m lidar, and the mowers in this dataset rated for both.
+<!-- lawn:end -->
+
 **December 2026 Holiday, Boxing Day & Southern Hemisphere Summer Deals:** [live December & Boxing Day robot mower deals](https://bestrobotmower.co/deals/christmas?utm_source=github&utm_medium=readme&utm_campaign=holiday-deals), [verified December partner promo codes](https://bestrobotmower.co/promo-codes?utm_source=github&utm_medium=readme&utm_campaign=holiday-deals) (`MAMMOTIONUS50` $50 off Mammotion new users, `CJ15OFF` $15 off MOVA, `SAVE20Q426` $20 off Blain's Farm & Fleet), and local-currency daily price boards for peak-summer [Australia (AUD)](https://bestrobotmower.co/au?utm_source=github&utm_medium=readme&utm_campaign=au-summer), [New Zealand (the Australian stores that deliver there)](https://bestrobotmower.co/nz?utm_source=github&utm_medium=readme&utm_campaign=nz-summer), [Canada (CAD)](https://bestrobotmower.co/ca?utm_source=github&utm_medium=readme&utm_campaign=ca-deals), [UK (GBP)](https://bestrobotmower.co/uk?utm_source=github&utm_medium=readme&utm_campaign=uk-deals), [Germany (EUR)](https://bestrobotmower.co/de?utm_source=github&utm_medium=readme&utm_campaign=de-deals), [Netherlands (EUR)](https://bestrobotmower.co/nl?utm_source=github&utm_medium=readme&utm_campaign=nl-deals), and [France (EUR)](https://bestrobotmower.co/fr?utm_source=github&utm_medium=readme&utm_campaign=fr-deals).
 
 <!-- bf-drops:start -->
